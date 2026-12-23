@@ -25,9 +25,9 @@
 ---
 
 ## 🏆 Receipts
-- **PL-300** — Power BI Data Analyst Associate · [Verify](https://learn.microsoft.com/api/credentials/share/en-us/HamzaRaja-3467/2F7F59280F6DFEEA?sharingId=29845978E5B6033E)
-- **DP-700** — Fabric Data Engineer Associate · [Verify](https://learn.microsoft.com/api/credentials/share/en-us/HamzaRaja-3467/8FA138A5827FA8A6?sharingId=29845978E5B6033E)
-- **DP-600** — Fabric Analytics Engineer Associate · [Verify](https://learn.microsoft.com/api/credentials/share/en-us/HamzaRaja-3467/51B74CBB564CC81?sharingId=29845978E5B6033E)
+- **PL-300** — Power BI Data Analyst Associate
+- **DP-700** — Fabric Data Engineer Associate
+- **DP-600** — Fabric Analytics Engineer Associate
 
 ---
 
