@@ -13,13 +13,21 @@
   </a>
 </p>
 
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-141414?style=flat-square&logo=python&logoColor=white" alt="Python"/>
+  <img src="https://img.shields.io/badge/SQL-141414?style=flat-square&logo=postgresql&logoColor=white" alt="SQL"/>
+  <img src="https://img.shields.io/badge/Fabric-141414?style=flat-square&logo=microsoft&logoColor=white" alt="Microsoft Fabric"/>
+  <img src="https://img.shields.io/badge/Power%20BI-141414?style=flat-square&logo=powerbi&logoColor=white" alt="Power BI"/>
+  <img src="https://img.shields.io/badge/React-141414?style=flat-square&logo=react&logoColor=white" alt="React"/>
+</p>
+
 ---
 
 ## ⚡ The Vibe
-- **Systems & Automation:** Wiring Up Pipelines, Scripts, And AI Workflows So Humans Stop Copy-Pasting
-- **Interfaces & Visuals:** Clean UI/UX, Frontends, And Dashboards That Actually Slap
-- **Full-Stack Tinkering:** Hopping Between Backend, Frontend, And Data Layers Without Flinching
-- **Always Leveling Up:** Python, SQL, Cloud Tooling, And Whatever Tech Is Worth Breaking
+- **Pipelines & Scripts:** Automating Manual Loops Before They Eat A Whole Afternoon
+- **Visual Systems:** Clean Interfaces, Sharp Dashboards, Zero Clutter
+- **Full-Stack Range:** Moving Between Backend, Frontend, And Data Layers Without Friction
+- **Always Shipping:** Testing Ideas, Breaking Edge Cases, Keeping What Actually Works
 
 ---
 
@@ -31,24 +39,19 @@
 ---
 
 ## 🧠 What's On The Radar
-- **AI-Native Workflows** → Agents, Automations, And Smarter Tooling
-- **Data & Analytics Infra** → Resilient Pipelines, Modeling, And Fast Queries
-- **Design-Led Engineering** → Multi-Themed Interfaces That Stay Fast Under Load
-- **Web Builds** → React, JS, HTML/CSS Connecting Real Logic To Real Users
+- **AI Workflows** → Agents, Tooling, And Practical Automation
+- **Data Architecture** → Fast Queries, Clean Models, Reliable Flows
+- **UI/UX Craft** → Multi-Themed Layouts That Still Load Instant
+- **Web Builds** → React, JS, HTML/CSS Tied To Real Logic
 
 ---
 
 ## 👾 Why Techorra
-`Tech + Chorra` — Quiet Builds, Loud Output.
+`Tech + Chorra` — Low Noise, High Signal.
 
 ---
 
 ## 🤝 Pull Up
 - ⭐ Star A Repo If It Saved You Time
 - 🐛 Open Issues, PRs, Or Wild Ideas
-- 📬 **LinkedIn:** [Qore-Hamza](https://www.linkedin.com/comm/mynetwork/discovery-see-all?usecase=PEOPLE_FOLLOWS&followMember=qore-hamza) · **YouTube:** [@Quicknology](https://www.youtube.com/@quicknology?sub_confirmation=1) · [@Genius-Coder](https://www.youtube.com/@Genius-coder?sub_confirmation=1) · [@Hamza_Techy](https://www.youtube.com/@hamza_Techy?sub_confirmation=1) · [@BI-Unlocked](https://www.youtube.com/@BI-unlocked?sub_confirmation=1)
-- ✉️ **Mail:** Connect2Hamza.Tech@Gmail.com
-
----
-
-<p align="center"><code>Let The Work Do The Talking.</code></p>
+- 📬 **LinkedIn:** [Qore-Hamza](https://www.linkedin.com/comm/mynetwork/discovery-see-all?usecase=PEOPLE_FOLLOWS&followMember=qore-hamza) · **YouTube:** [@Quicknology](https://www.youtube.com/@quicknology?sub_confirmation=1) · [@Genius-Coder](https://www.youtube.com/@Genius-coder?sub_confirmation=1) · [@Hamza_Techy](https://www.youtube.com/@hamza_Techy?sub_confirmation=1) · [@BI-Unlocked](
