@@ -6,11 +6,11 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/comm/mynetwork/discovery-see-all?usecase=PEOPLE_FOLLOWS&followMember=qore-hamza" target="_blank">
-    <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=FFFFFF&labelColor=0D1117" alt="Follow Me on LinkedIn"/>
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
   &nbsp;
   <a href="https://techorra.github.io/QoreHamza/" target="_blank">
-    <img src="https://img.shields.io/badge/PORTFOLIO-7C3AED?style=for-the-badge&logo=vercel&logoColor=FFFFFF&labelColor=0D1117" alt="Visit My Portfolio"/>
+    <img src="https://img.shields.io/badge/Portfolio-162232?style=for-the-badge" alt="Portfolio"/>
   </a>
 </p>
 
