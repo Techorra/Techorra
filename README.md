@@ -24,7 +24,7 @@
 
 ---
 
-## 🏆 Receipts
+## 🏆 Certifications
 - **PL-300** — Power BI Data Analyst Associate
 - **DP-700** — Fabric Data Engineer Associate
 - **DP-600** — Fabric Analytics Engineer Associate
@@ -47,7 +47,7 @@
 ## 🤝 Pull Up
 - ⭐ Star A Repo If It Saved You Time
 - 🐛 Open Issues, PRs, Or Wild Ideas
-- 📬 **LinkedIn:** [Qore-Hamza](https://www.linkedin.com/comm/mynetwork/discovery-see-all?usecase=PEOPLE_FOLLOWS&followMember=qore-hamza) · **YouTube:** [@Quicknology](https://www.youtube.com/@quicknology?sub_confirmation=1) · [@Genius-Coder](https://www.youtube.com/@Genius-coder?sub_confirmation=1) · [@Hamza_Techy](https://www.youtube.com/@hamza_Techy?sub_confirmation=1) · [@BI-Unlocked](https://www.youtube.com/@BI-unlocked?sub_confirmation=1)
+- 📬 **LinkedIn:** [Qore-Hamza](https://www.linkedin.com/comm/mynetwork/discovery-see-all?usecase=PEOPLE_FOLLOWS&followMember=qore-hamza)
 - ✉️ **Mail:** Connect2Hamza.Tech@Gmail.com
 
 ---
