@@ -13,8 +13,6 @@
   </a>
 </p>
 
-<p align="center"><code>&gt;&gt;&gt; Status: Shipping_Quietly // No_Mid_Allowed</code></p>
-
 ---
 
 ## ⚡ The Vibe
