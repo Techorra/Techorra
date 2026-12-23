@@ -6,19 +6,12 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/comm/mynetwork/discovery-see-all?usecase=PEOPLE_FOLLOWS&followMember=qore-hamza" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="Follow Me on LinkedIn"/>
+    <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=FFFFFF&labelColor=0D1117" alt="Follow Me on LinkedIn"/>
   </a>
+  &nbsp;
   <a href="https://techorra.github.io/QoreHamza/" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=githubpages&logoColor=white" alt="Visit My Portfolio"/>
+    <img src="https://img.shields.io/badge/PORTFOLIO-7C3AED?style=for-the-badge&logo=vercel&logoColor=FFFFFF&labelColor=0D1117" alt="Visit My Portfolio"/>
   </a>
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-141414?style=flat-square&logo=python&logoColor=white" alt="Python"/>
-  <img src="https://img.shields.io/badge/SQL-141414?style=flat-square&logo=postgresql&logoColor=white" alt="SQL"/>
-  <img src="https://img.shields.io/badge/Fabric-141414?style=flat-square&logo=microsoft&logoColor=white" alt="Microsoft Fabric"/>
-  <img src="https://img.shields.io/badge/Power%20BI-141414?style=flat-square&logo=powerbi&logoColor=white" alt="Power BI"/>
-  <img src="https://img.shields.io/badge/React-141414?style=flat-square&logo=react&logoColor=white" alt="React"/>
 </p>
 
 ---
@@ -54,4 +47,9 @@
 ## 🤝 Pull Up
 - ⭐ Star A Repo If It Saved You Time
 - 🐛 Open Issues, PRs, Or Wild Ideas
-- 📬 **LinkedIn:** [Qore-Hamza](https://www.linkedin.com/comm/mynetwork/discovery-see-all?usecase=PEOPLE_FOLLOWS&followMember=qore-hamza) · **YouTube:** [@Quicknology](https://www.youtube.com/@quicknology?sub_confirmation=1) · [@Genius-Coder](https://www.youtube.com/@Genius-coder?sub_confirmation=1) · [@Hamza_Techy](https://www.youtube.com/@hamza_Techy?sub_confirmation=1) · [@BI-Unlocked](
+- 📬 **LinkedIn:** [Qore-Hamza](https://www.linkedin.com/comm/mynetwork/discovery-see-all?usecase=PEOPLE_FOLLOWS&followMember=qore-hamza) · **YouTube:** [@Quicknology](https://www.youtube.com/@quicknology?sub_confirmation=1) · [@Genius-Coder](https://www.youtube.com/@Genius-coder?sub_confirmation=1) · [@Hamza_Techy](https://www.youtube.com/@hamza_Techy?sub_confirmation=1) · [@BI-Unlocked](https://www.youtube.com/@BI-unlocked?sub_confirmation=1)
+- ✉️ **Mail:** Connect2Hamza.Tech@Gmail.com
+
+---
+
+<p align="center"><code>Let The Work Do The Talking.</code></p>
